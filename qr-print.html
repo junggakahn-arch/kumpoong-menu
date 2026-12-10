@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금풍대구탕 QR 메뉴판 · 인쇄용</title>
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  html,body{margin:0; padding:0; background:#e9e3d8; font-family:"Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+  .sheet{
+    width:210mm; min-height:297mm; margin:0 auto; background:#faf6ef;
+    display:flex; align-items:center; justify-content:center; position:relative;
+  }
+  .sheet img{width:100%; height:auto; display:block}
+  .tools{
+    max-width:210mm; margin:16px auto; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;
+  }
+  .tools a, .tools button{
+    padding:11px 18px; border-radius:10px; border:1px solid #cbb99f; background:#fff;
+    color:#211a14; font-size:14px; font-weight:600; text-decoration:none; cursor:pointer;
+  }
+  .tools button.primary{background:#1d1712; color:#f7ecd9; border-color:#1d1712}
+  .tools p{flex:0 0 100%; text-align:center; font-size:12.5px; color:#6b5d50; margin:2px 0 0}
+  @media print{
+    html,body{background:#fff}
+    .tools{display:none}
+    .sheet{margin:0; box-shadow:none}
+  }
+</style>
+</head>
+<body>
+  <div class="tools">
+    <button class="primary" onclick="window.print()">인쇄하기 (A4)</button>
+    <a href="assets/qr-card.png" download="금풍대구탕_QR메뉴판_카드.png">이미지로 저장</a>
+    <a href="index.html">메뉴판 열기</a>
+    <p>테이블·출입문에 붙일 A4 한 장입니다. 인쇄 시 여백 없이, 배율 100%로 인쇄해 주세요.</p>
+  </div>
+  <div class="sheet">
+    <img src="assets/qr-card.png" alt="금풍대구탕 QR 메뉴판 — 휴대폰 카메라로 스캔하면 메뉴가 열립니다">
+  </div>
+</body>
+</html>
